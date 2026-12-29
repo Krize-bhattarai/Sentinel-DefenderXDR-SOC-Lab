@@ -1,4 +1,4 @@
-![Microsoft Sentinel & Defender XDR SOC Lab](assets/banner.jpg)
+![Microsoft Sentinel & Defender XDR SOC Lab](assets/banner.webp)
 
 # Microsoft Sentinel & Defender XDR — SOC Detection & Threat Hunting Lab
 
@@ -8,7 +8,7 @@ A hands-on detection engineering, threat hunting, and SOAR automation repository
 
 ## Architecture Overview
 
-![SOC Lab Architecture](assets/architecture.jpg)
+![SOC Lab Architecture](assets/architecture.webp)
 
 ### Key Capabilities Demonstrated
 - **Unified Telemetry & ASIM Normalization:** Standardizing vendor-specific logs (Palo Alto, Okta, Linux SSH) using `_Im_Authentication` parsers for vendor-agnostic detections.
@@ -21,7 +21,7 @@ A hands-on detection engineering, threat hunting, and SOAR automation repository
 
 ## End-to-End Hunting & Automation Lifecycle
 
-![Threat Hunting Lifecycle](assets/hunting-lifecycle.jpg)
+![Threat Hunting Lifecycle](assets/hunting-lifecycle.webp)
 
 ---
 
